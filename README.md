@@ -3,7 +3,6 @@
 Asentz is a USDC vault on Base that manages concentrated-liquidity positions (Aerodrome Slipstream and Uniswap V3).
 
 - App: https://app.asentz.com
-- Official contract list (also served by the app): https://app.asentz.com/contracts
 - Chain: Base (chain id 8453)
 
 ## Official contracts on Base
@@ -38,4 +37,4 @@ Current timelock delays and role holders can be read on-chain (`getMinDelay()`, 
 
 ## Contact
 
-security@asentz.com
+management@asentz.com
