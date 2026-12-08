@@ -13,6 +13,8 @@ Asentz is a USDC vault on Base that manages concentrated-liquidity positions (Ae
 | RWA Vault implementation | `0x3f5d33F637C3418E48A20487cf97B61cbaB6a1a1` | https://basescan.org/address/0x3f5d33F637C3418E48A20487cf97B61cbaB6a1a1 |
 | ZapRouter | `0x0d134da0351078464DB060066FA06175Fb794b77` | https://basescan.org/address/0x0d134da0351078464DB060066FA06175Fb794b77 |
 | AutoDeposit (proxy) | `0x828abB4588c4E82bf295e1E44B344A99b6b1eAF1` | https://basescan.org/address/0x828abB4588c4E82bf295e1E44B344A99b6b1eAF1 |
+| AutoDeposit implementation | `0x340620fccd157a0fffac3a86af1ec974af898b64` | https://basescan.org/address/0x340620fccd157a0fffac3a86af1ec974af898b64 |
+| TokenManager (approval target for USDC deposits via ZapRouter) | `0x1F8286DAf08ebe3aaF5237D4947544480D4B3654` | https://basescan.org/address/0x1F8286DAf08ebe3aaF5237D4947544480D4B3654 |
 | Rebalance Executor | `0xF70469F7FEC8F5Cf472d042984bA5dDe0F692895` | https://basescan.org/address/0xF70469F7FEC8F5Cf472d042984bA5dDe0F692895 |
 
 ## Governance
